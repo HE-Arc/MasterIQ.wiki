@@ -1,5 +1,5 @@
 # Bienvenue sur le wiki de MasterIQ
-MasterIQ est une application web inspiré du jeu de société swissIQ. Le but est de maximiser son score dans les différentes catégorie de questions.
+MasterIQ est une application web inspiré du jeu de société swissIQ. Le but est de maximiser son score, symboliser par un IQ, dans les différentes catégorie de questions.
 
 ## Documentation 
 - [Cahier des charges](Cahier-des-charges)
