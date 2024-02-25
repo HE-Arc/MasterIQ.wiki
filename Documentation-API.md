@@ -116,6 +116,28 @@ Success response example:
 | Parameters                 	| -                                        	|
 | Failure cases             	| User is not authentificated - 401        	|
 
+Body example:  
+{  
+"question": "How old is Harry Potter at the beginning of the first book?",  
+"options": [  
+"11",  
+"15",  
+"He wasn't born"  
+],  
+"answer": "1"  
+}  
+
+Success response example:
+{
+"question": "How old is Harry Potter at the beginning of the first book?",  
+"options": [  
+"11",  
+"15",  
+"He wasn't born"  
+],  
+"answer": "1"  
+}
+
 
 | POST                        	| /question/answer/option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
@@ -126,6 +148,24 @@ Success response example:
 | Parameters                	| -                                                                    	|
 | Failure cases              	| User is not authentificated - 401 User did not ask for options - 403 	|
 
+request body example:  
+{  
+"answer":"A"  
+}  
+
+success response examples:  
+{  
+"user_is_correct":true,  
+"right_answer":"1",  
+"answer_sent":"1"  
+}  
+or  
+{  
+"user_is_correct":false,  
+"right_answer":"1",  
+"answer_sent":"he wasn't born"  
+}  
+
 | POST                        	| /question/answer/text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
@@ -134,6 +174,10 @@ Success response example:
 | Controller                  	|                                                                        	|
 | Parameters               	| -                                                                      	|
 | Failure cases               	| User is not authentificated - 401 User already asked for options - 403 	|
+
+{
+"answer":"he wasn't born"
+}
 
 | GET                         	| /leaderboard/{category_id}                                      	|
 |-----------------------------	|-----------------------------------------------------------------	|
