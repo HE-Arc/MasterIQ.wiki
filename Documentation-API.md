@@ -77,6 +77,7 @@ Success response example:
 | Parameters                 	| category_id: ID of the question's category                     	|
 | Failure cases                	| User is not authentificated - 401 Category does not exist - 404       |
 
+Success response example
 {  
 "question_id":1,
 "category_id":1,  
@@ -116,7 +117,7 @@ Success response example:
 | Parameters                 	| -                                        	|
 | Failure cases             	| User is not authentificated - 401        	|
 
-Body example:  
+Request body example:  
 {  
 "question": "How old is Harry Potter at the beginning of the first book?",  
 "options": [  
@@ -175,9 +176,23 @@ or
 | Parameters               	| -                                                                      	|
 | Failure cases               	| User is not authentificated - 401 User already asked for options - 403 	|
 
+Request body example:
 {
 "answer":"he wasn't born"
 }
+
+success response examples:  
+{  
+"user_is_correct":true,  
+"right_answer":"1",  
+"answer_sent":"1"  
+}  
+or  
+{  
+"user_is_correct":false,  
+"right_answer":"1",  
+"answer_sent":"he wasn't born"  
+}  
 
 | GET                         	| /leaderboard/{category_id}                                      	|
 |-----------------------------	|-----------------------------------------------------------------	|
@@ -188,6 +203,23 @@ or
 | Parameters                 	| -                                                               	|
 | Failure cases              	| User is not authentificated - 401 Category does not exist - 404 	|
 
+Success response example:  
+[  
+    {  
+    "user_id":123,  
+    "user_name":"Strogator",  
+    "user_iq":150
+    },  
+    {  
+    "user_id":3,  
+    "user_name":"Krucksy",  
+    "user_iq":136 
+    },  
+...  
+] 
+
+
+
 | GET                         	| /user_position/{category_id}                                    	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user rank and IQ in category                                	|
@@ -196,6 +228,12 @@ or
 | Controller                  	|                                                                 	|
 | Parameters               	| -                                                               	|
 | Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
+
+Success response example:  
+{  
+"user_rank": 45,  
+"user_iq": 108  
+}  
 
 | GET                         	| /user_iq/{category_id}                                          	|
 |-----------------------------	|-----------------------------------------------------------------	|
@@ -206,10 +244,15 @@ or
 | Parameters                 	| -                                                               	|
 | Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
 
+Success response example:  
+{  
+"user_iq": 108  
+}  
+
 | POST                        	| /login                          	|
 |-----------------------------	|---------------------------------	|
 | Description                 	| Authentificate user             	|
-| Result Type                 	| JSON                            	|
+| Result Type                 	| -                          	|
 | Authentification mandatory? 	| No                              	|
 | Controller                  	|                                 	|
 | Parameters                 	| -                               	|
@@ -218,7 +261,7 @@ or
 | POST                        	| /register                    	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
-| Result Type                 	| JSON                         	|
+| Result Type                 	| -                        	|
 | Authentification mandatory? 	| No                           	|
 | Controller                  	|                              	|
 | Parameters                  	| -                            	|
