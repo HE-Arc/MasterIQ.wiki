@@ -9,7 +9,7 @@
 | Failure cases               	| User is not authentificated - 401              	|
 
 Success response exemple:  
-[
+[  
     {  
     "category_id": 1
     "category_name":"animals",  
