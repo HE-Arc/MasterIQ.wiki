@@ -5,9 +5,21 @@
 | Result Type                 	| JSON                                           	|
 | Authentification mandatory? 	| Yes                                            	|
 | Controller                  	|                                                	|
-| Paramètres                  	| -                                              	|
-| Cas d'échec                 	| User is not authentificated - 401              	|
+| Parameters               	| -                                              	|
+| Failure cases               	| User is not authentificated - 401              	|
 
+Sucess response exemple:
+{
+1:  {
+    "category":"animals",
+    "user_iq":"107",
+    },
+2:  {
+    "category":"movies",
+    "user_iq":"96",
+    },
+...
+}
 
 | GET                         	| /global_leaderboard                 	|
 |-----------------------------	|-------------------------------------	|
