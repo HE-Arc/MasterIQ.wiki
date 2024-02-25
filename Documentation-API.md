@@ -60,7 +60,7 @@
 | Cas d'échec                 	| User is not authentificated - 401        	|
 
 
-| POST                        	| /question/answers/option                                             	|
+| POST                        	| /question/answer/option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
 | Result Type                 	| JSON                                                                 	|
@@ -68,4 +68,13 @@
 | Controller                  	|                                                                      	|
 | Paramètres                  	| -                                                                    	|
 | Cas d'échec                 	| User is not authentificated - 401 User did not ask for options - 403 	|
+
+| POST                        	| /question/answer/text                                                 	|
+|-----------------------------	|------------------------------------------------------------------------	|
+| Description                 	| Send answer to current question, as text                               	|
+| Result Type                 	| JSON                                                                   	|
+| Authentification mandatory? 	| Yes                                                                    	|
+| Controller                  	|                                                                        	|
+| Paramètres                  	| -                                                                      	|
+| Cas d'échec                 	| User is not authentificated - 401 User already asked for options - 403 	|
 
