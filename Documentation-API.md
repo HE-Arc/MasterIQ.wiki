@@ -29,8 +29,8 @@ Success response exemple:
 | Result Type                 	| JSON                                	|
 | Authentification mandatory? 	| Yes                                 	|
 | Controller                  	|                                     	|
-| Paramètres                  	| -                                   	|
-| Cas d'échec                 	| User is not authentificated - 401   	|
+| Parameters                  	| -                                   	|
+| Failure cases              	| User is not authentificated - 401   	|
 
 Success response infos:  
 JSON array are ordered. The first element of the list is the first player, and it then goes in descending order  
@@ -58,8 +58,8 @@ Success response example:
 | Result Type                 	| JSON                                                      	|
 | Authentification mandatory? 	| Yes                                                       	|
 | Controller                  	|                                                           	|
-| Paramètres                  	| -                                                         	|
-| Cas d'échec                 	| User is not authentificated - 401                         	|
+| Parameters                  	| -                                                         	|
+| Failure cases                	| User is not authentificated - 401                         	|
 
 
 | POST                        	| /question/{category_id}                                        	|
@@ -68,8 +68,8 @@ Success response example:
 | Result Type                 	| JSON                                                           	|
 | Authentification mandatory? 	| Yes                                                            	|
 | Controller                  	|                                                                	|
-| Paramètres                  	| category_id: ID of the question's category                     	|
-| Cas d'échec                 	| User is not authentificated - 401 Category does not exist - 404                            	|
+| Parameters                 	| category_id: ID of the question's category                     	|
+| Failure cases                	| User is not authentificated - 401 Category does not exist - 404                            	|
 
 
 | GET                         	| /question/options                               	|
@@ -78,8 +78,8 @@ Success response example:
 | Result Type                 	| JSON                                            	|
 | Authentification mandatory? 	| Yes                                             	|
 | Controller                  	|                                                 	|
-| Paramètres                  	| -                                               	|
-| Cas d'échec                 	| User is not authentificated - 401               	|
+| Parameters                 	| -                                               	|
+| Failure cases                	| User is not authentificated - 401               	|
 
 
 
@@ -89,8 +89,8 @@ Success response example:
 | Result Type                 	| JSON                                   	|
 | Authentification mandatory? 	| Yes                                      	|
 | Controller                  	|                                          	|
-| Paramètres                  	| -                                        	|
-| Cas d'échec                 	| User is not authentificated - 401        	|
+| Parameters                 	| -                                        	|
+| Failure cases             	| User is not authentificated - 401        	|
 
 
 | POST                        	| /question/answer/option                                             	|
@@ -99,8 +99,8 @@ Success response example:
 | Result Type                 	| JSON                                                                 	|
 | Authentification mandatory? 	| Yes                                                                  	|
 | Controller                  	|                                                                      	|
-| Paramètres                  	| -                                                                    	|
-| Cas d'échec                 	| User is not authentificated - 401 User did not ask for options - 403 	|
+| Parameters                	| -                                                                    	|
+| Failure cases              	| User is not authentificated - 401 User did not ask for options - 403 	|
 
 | POST                        	| /question/answer/text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
@@ -108,8 +108,8 @@ Success response example:
 | Result Type                 	| JSON                                                                   	|
 | Authentification mandatory? 	| Yes                                                                    	|
 | Controller                  	|                                                                        	|
-| Paramètres                  	| -                                                                      	|
-| Cas d'échec                 	| User is not authentificated - 401 User already asked for options - 403 	|
+| Parameters               	| -                                                                      	|
+| Failure cases               	| User is not authentificated - 401 User already asked for options - 403 	|
 
 | GET                         	| /leaderboard/{category_id}                                      	|
 |-----------------------------	|-----------------------------------------------------------------	|
@@ -117,8 +117,8 @@ Success response example:
 | Result Type                 	| JSON                                                            	|
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
-| Paramètres                  	| -                                                               	|
-| Cas d'échec                 	| User is not authentificated - 401 Category does not exist - 404 	|
+| Parameters                 	| -                                                               	|
+| Failure cases              	| User is not authentificated - 401 Category does not exist - 404 	|
 
 | GET                         	| /user_position/{category_id}                                    	|
 |-----------------------------	|-----------------------------------------------------------------	|
@@ -126,8 +126,8 @@ Success response example:
 | Result Type                 	| JSON                                                            	|
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
-| Paramètres                  	| -                                                               	|
-| Cas d'échec                 	| User is not authentificated - 401 Category does not exist - 404 	|
+| Parameters               	| -                                                               	|
+| Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
 
 | GET                         	| /user_iq/{category_id}                                          	|
 |-----------------------------	|-----------------------------------------------------------------	|
@@ -135,8 +135,8 @@ Success response example:
 | Result Type                 	| JSON                                                            	|
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
-| Paramètres                  	| -                                                               	|
-| Cas d'échec                 	| User is not authentificated - 401 Category does not exist - 404 	|
+| Parameters                 	| -                                                               	|
+| Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
 
 | POST                        	| /login                          	|
 |-----------------------------	|---------------------------------	|
@@ -144,8 +144,8 @@ Success response example:
 | Result Type                 	| JSON                            	|
 | Authentification mandatory? 	| No                              	|
 | Controller                  	|                                 	|
-| Paramètres                  	| -                               	|
-| Cas d'échec                 	| Login credentials unvalid - 401 	|
+| Parameters                 	| -                               	|
+| Failure cases             	| Login credentials unvalid - 401 	|
 
 | POST                        	| /register                    	|
 |-----------------------------	|------------------------------	|
@@ -153,6 +153,6 @@ Success response example:
 | Result Type                 	| JSON                         	|
 | Authentification mandatory? 	| No                           	|
 | Controller                  	|                              	|
-| Paramètres                  	| -                            	|
-| Cas d'échec                 	| Username already taken - 409 	|
+| Parameters                  	| -                            	|
+| Failure cases           	| Username already taken - 409 	|
 
