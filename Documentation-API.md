@@ -61,6 +61,12 @@ Success response example:
 | Parameters                  	| -                                                         	|
 | Failure cases                	| User is not authentificated - 401                         	|
 
+Success response example:  
+{  
+"user_rank": 45,  
+"user_score": 1000  
+}  
+
 
 | POST                        	| /question/{category_id}                                        	|
 |-----------------------------	|----------------------------------------------------------------	|
@@ -69,7 +75,14 @@ Success response example:
 | Authentification mandatory? 	| Yes                                                            	|
 | Controller                  	|                                                                	|
 | Parameters                 	| category_id: ID of the question's category                     	|
-| Failure cases                	| User is not authentificated - 401 Category does not exist - 404                            	|
+| Failure cases                	| User is not authentificated - 401 Category does not exist - 404       |
+
+{  
+"question_id":1,
+"category_id":1,  
+"category_name":"animals",  
+"question":"What is the fastest animal in the world?"
+}
 
 
 | GET                         	| /question/options                               	|
@@ -81,6 +94,17 @@ Success response example:
 | Parameters                 	| -                                               	|
 | Failure cases                	| User is not authentificated - 401               	|
 
+Success response example:  
+{  
+"question_id":1,  
+"number_of_options":4,  
+"options:" {  
+"A":"the panther",  
+"B":"the cheetah",  
+"C":"the jaguar",  
+"D":"the leopard",  
+}  
+}  
 
 
 | POST                        	| /question                                	|
