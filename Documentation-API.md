@@ -68,7 +68,7 @@ Success response example:
 }  
 
 
-| POST                        	| /question/{category_id}                                        	|
+| GET                        	| /question/{category_id}                                        	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
 | Result Type                 	| JSON                                                           	|
