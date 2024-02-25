@@ -82,8 +82,8 @@ Success response example
 "question_id":1,
 "category_id":1,  
 "category_name":"animals",  
-"question":"What is the fastest animal in the world?"
-}
+"question":"What is the fastest animal in the world?"  
+}  
 
 
 | GET                         	| /question/options                               	|
