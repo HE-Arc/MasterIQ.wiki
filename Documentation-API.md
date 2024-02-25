@@ -8,18 +8,20 @@
 | Parameters               	| -                                              	|
 | Failure cases               	| User is not authentificated - 401              	|
 
-Sucess response exemple:  
-{  
-1:  {  
-    "category":"animals",  
+Success response exemple:  
+[
+    {  
+    "category_id": 1
+    "category_name":"animals",  
     "user_iq":"107",  
     },  
-2:  {  
-    "category":"movies",  
+    {  
+    "category_id": 2
+    "category_name":"movies",  
     "user_iq":"96",  
     },  
 ...  
-}
+]
 
 | GET                         	| /global_leaderboard                 	|
 |-----------------------------	|-------------------------------------	|
@@ -30,6 +32,24 @@ Sucess response exemple:
 | Paramètres                  	| -                                   	|
 | Cas d'échec                 	| User is not authentificated - 401   	|
 
+Success response infos:
+JSON array are ordered. The first element of the list is the first player, and it then goes in descending order
+The array must contains at maximum 10 entry. If there is less than 10 entry, it means that there is less than 10 players in the database. 
+Score calculation is still not decided, scores in example may not be representative of real data.
+Success response example:
+[
+    {
+    "user_id":123,
+    "user_name":"Strogator",
+    "user_score":1890
+    },
+    {
+    "user_id":3,
+    "user_name":"Krucksy",
+    "user_score":1800
+    },
+...
+]
 
 | GET                         	| /global_user_position                                     	|
 |-----------------------------	|-----------------------------------------------------------	|
