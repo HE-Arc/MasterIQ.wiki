@@ -9,7 +9,7 @@
 | Failure cases               	| User is not authentificated - 401              	|
 
 Sucess response exemple:  
-{  
+[  
 1:  {  
     "category":"animals",  
     "user_iq":"107",  
@@ -19,7 +19,7 @@ Sucess response exemple:
     "user_iq":"96",  
     },  
 ...  
-}  
+]  
 
 | GET                         	| /global_leaderboard                 	|
 |-----------------------------	|-------------------------------------	|
