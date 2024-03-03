@@ -100,10 +100,10 @@ Success response example:
 "question_id":1,  
 "number_of_options":4,  
 "options:" {  
-"A":"the panther",  
-"B":"the cheetah",  
-"C":"the jaguar",  
-"D":"the leopard",  
+"234:"the panther",  
+"432":"the cheetah",  
+"234":"the jaguar",  
+"324":"the leopard",  
 }  
 }  
 
@@ -151,7 +151,7 @@ Success response example:
 
 request body example:  
 {  
-"answer":"A"  
+"answer":"232"  
 }  
 
 success response examples:  
