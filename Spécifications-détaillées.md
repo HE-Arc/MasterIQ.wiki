@@ -30,7 +30,7 @@ L'applicatif sera adaptatif à toute taille d'écran, y compris téléphone port
 
 # Objectifs secondaires
 
-## Le joueur peut choisir de répondre directement à la question (texte) ou de demander des propositions de réponse (impliquant plus ou moins de score).
+## Type de réponse.
 
 L'application proposera au joueur de répondre de deux manière différentes. La première sera au travers d'un champs textuelle sans indication aucune offrant un maximum de point. La deuxième sera sous forme de champs multiple, offrant un nombre de point réduit. 
 
