@@ -3,6 +3,12 @@
 Le projet "MasterIQ" vise à créer une application permettant aux joueurs de maximiser leurs scores (IQ) dans chaque catégories de quiz. Quand le joueur répond juste à une question, son IQ augmente, quand il répond faux, son IQ diminue. Le joueur doit être enregistré pour jouer car l'application va mémoriser ses IQ's pour chacune de ses catégories. Le joueur peut répondre a autant de questions qu'il souhaite, mais à ses risques et périls.
 Pour répondre à une question, le joueur peut soit répondre directement avec une réponse au format texte (gagnant beaucoup d'IQ en cas de bonne réponse) ou demander des propositions de réponses (gagnant moins d'IQ en cas de bonne réponse).
 
+# But
+Maximiser son IQ global en ayant le score le plus élevé dans autant de catégorie que possible.
+
+# Fin de partie
+Le jeu est sans fin, il ne possède aucune condition explicite de victoire ou de défaite. 
+
 # Objectifs principaux
 
 1. Afficher la liste des catégories avec l'IQ du joueur pour chaque catégorie.
