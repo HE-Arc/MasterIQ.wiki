@@ -18,7 +18,9 @@ Pour profiter de l'applicatif l'utilisateur doit être connecté, de cette faço
 
 ## Thème communautaire avec des questions proposées par les utilisateurs.
 
-Une catégorie spéciale, nommé communautaire sera proposé, celle-ci ne bénéficiera d'aucune forme de modération. Pour autant un pop up avertira le joueur que la catégorie n'est pas modéré et que du coup celle-ci peut contenir du contenu inapproprié. Chaque utilisateur aura la possibilité d'ajouter une ou plusieurs questions avec leur réponse en identifiant la réponse correcte.  
+Une catégorie spéciale, nommé communautaire sera proposé, celle-ci ne bénéficiera d'aucune forme de modération. Pour autant un paragraphe avertira le joueur que la catégorie n'est pas modéré et que du coup celle-ci peut contenir du contenu inapproprié.
+
+Chaque utilisateur aura la possibilité au travers d'une page prévu à cette effet, d'ajouter une ou plusieurs questions avec leur réponse en identifiant la réponse correcte.  
 
 ## Choix des questions aléatoire.
 
@@ -38,7 +40,7 @@ Lorsque l'utilisateur décide de voir les propositions de réponse le champs tex
 
 ## Classement des joueurs par catégorie.
 
-Dans chaque catégorie, excepté si l'utilisateur est sur mobile, un tableau affichera le nom et le score des meilleurs joueur de la catégorie.
+Dans chaque catégorie un tableau affichera le nom et le score des meilleurs joueur de la catégorie.
 
 ## Classement général en moyennant les IQ des joueurs.
 
