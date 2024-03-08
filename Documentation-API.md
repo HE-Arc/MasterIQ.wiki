@@ -25,6 +25,19 @@ Success response exemple:
 ...  
 ]
 
+
+| GET                         	| /image/{category_id}                         	|
+|-----------------------------	|------------------------------------------------	|
+| Description                 	| Get category image 	|
+| Result Type                 	| Image|
+| Authentification mandatory? 	| No                                          	|
+| Controller                  	|                                                	|
+| Parameters               	| -                                              	|
+| Failure cases               	| Category doesn't exist  - 404           	|
+
+Success response exemple:  
+return image
+
 | GET                         	| /global_leaderboard                 	|
 |-----------------------------	|-------------------------------------	|
 | Description                 	| Get the 10 global best best players 	|
