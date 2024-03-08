@@ -21,7 +21,7 @@ Success response exemple: (keys are category id)
 }  
 
 
-| GET                         	| category/{category_id}/image                       	|
+| GET                         	| /category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
 | Result Type                 	| Image|
