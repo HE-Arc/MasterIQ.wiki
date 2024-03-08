@@ -11,13 +11,15 @@
 Success response exemple:  
 [  
     {  
-    "category_id": 1
+    "category_id": 1,  
     "category_name":"animals",  
+    "image_path": "https://pathToImage.jpg",  
     "user_iq":"107",  
     },  
     {  
-    "category_id": 2
+    "category_id": 2,  
     "category_name":"movies",  
+    "image_path": "https://pathToImage.jpg",  
     "user_iq":"96",  
     },  
 ...  
