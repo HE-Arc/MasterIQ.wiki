@@ -1,5 +1,5 @@
 
-| GET                         	| /categories_with_iq                            	|
+| GET                         	| /category/iq                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get all categories with the IQ of current User 	|
 | Result Type                 	| JSON                                           	|
@@ -8,25 +8,20 @@
 | Parameters               	| -                                              	|
 | Failure cases               	| User is not authentificated - 401              	|
 
-Success response exemple:  
-[  
-    {  
-    "category_id": 1,  
-    "category_name":"animals",  
-    "image_path": "https://pathToImage.jpg",  
-    "user_iq":"107",  
-    },  
-    {  
-    "category_id": 2,  
-    "category_name":"movies",  
-    "image_path": "https://pathToImage.jpg",  
-    "user_iq":"96",  
-    },  
-...  
-]
+Success response exemple: (keys are category id) 
+{
+  "1": {
+    "category_name": "Animals",
+    "user_iq": 100
+  },
+  "2": {
+    "category_name": "Brain Teasers",
+    "user_iq": 100
+  }
+}
 
 
-| GET                         	| /image/{category_id}                         	|
+| GET                         	| category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
 | Result Type                 	| Image|
