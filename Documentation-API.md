@@ -8,17 +8,17 @@
 | Parameters               	| -                                              	|
 | Failure cases               	| User is not authentificated - 401              	|
 
-Success response exemple: (keys are category id) 
-{
-  "1": {
-    "category_name": "Animals",
-    "user_iq": 100
-  },
-  "2": {
-    "category_name": "Brain Teasers",
-    "user_iq": 100
-  }
-}
+Success response exemple: (keys are category id)   
+{  
+  "1": {  
+    "category_name": "Animals",  
+    "user_iq": 100  
+  },  
+  "2": {  
+    "category_name": "Brain Teasers",  
+    "user_iq": 100  
+  }  
+}  
 
 
 | GET                         	| category/{category_id}/image                       	|
@@ -33,7 +33,7 @@ Success response exemple: (keys are category id)
 Success response exemple:  
 return image
 
-| GET                         	| /global_leaderboard                 	|
+| GET                         	| /rank/global/leaderboard             	|
 |-----------------------------	|-------------------------------------	|
 | Description                 	| Get the 10 global best best players 	|
 | Result Type                 	| JSON                                	|
@@ -62,7 +62,7 @@ Success response example:
 ...  
 ]  
   
-| GET                         	| /global_user_position                                     	|
+| GET                         	| /rank/global/user                                   	|
 |-----------------------------	|-----------------------------------------------------------	|
 | Description                 	| Get the position in leaderboard and score of current user 	|
 | Result Type                 	| JSON                                                      	|
@@ -78,7 +78,7 @@ Success response example:
 }  
 
 
-| GET                        	| /question/{category_id}                                        	|
+| GET                        	| /question/{category_id}/                                  	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
 | Result Type                 	| JSON                                                           	|
@@ -204,7 +204,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| GET                         	| /leaderboard/{category_id}                                      	|
+| GET                         	| /rank/{category_id}/leaderboard                               	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get best players in category                                    	|
 | Result Type                 	| JSON                                                            	|
@@ -245,7 +245,7 @@ Success response example:
 "user_iq": 108  
 }  
 
-| GET                         	| /user_iq/{category_id}                                          	|
+| GET                         	| /rank/{category_id}/user                                        	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user IQ in category                                         	|
 | Result Type                 	| JSON                                                            	|
@@ -259,7 +259,7 @@ Success response example:
 "user_iq": 108  
 }  
 
-| POST                        	| /login                          	|
+| POST                        	| /user/login                          	|
 |-----------------------------	|---------------------------------	|
 | Description                 	| Authentificate user             	|
 | Result Type                 	| -                          	|
@@ -268,7 +268,7 @@ Success response example:
 | Parameters                 	| -                               	|
 | Failure cases             	| Login credentials unvalid - 401 	|
 
-| POST                        	| /register                    	|
+| POST                        	| /user/register                    	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
 | Result Type                 	| -                        	|
