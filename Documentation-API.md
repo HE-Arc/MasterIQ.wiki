@@ -1,4 +1,5 @@
 
+Implémenté
 | GET                         	| /category/iq                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get all categories with the IQ of current User 	|
@@ -20,7 +21,7 @@ Success response exemple: (keys are category id)
   }  
 }  
 
-
+Implémenté
 | GET                         	| /category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
