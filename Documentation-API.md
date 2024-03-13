@@ -278,3 +278,12 @@ Success response example:
 | Parameters                  	| -                            	|
 | Failure cases           	| Username already taken - 409 	|
 
+| GET                           | /coffee               	|
+|-----------------------------	|------------------------------	|
+| Description                 	| Brew a coffee     	        |
+| Result Type                 	| -                        	|
+| Authentification mandatory? 	| No                           	|
+| Controller                  	|                              	|
+| Parameters                  	| -                            	|
+| Failure cases           	| The pot is a teapot - 418 	|
+
