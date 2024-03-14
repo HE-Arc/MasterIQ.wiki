@@ -118,7 +118,7 @@ Success response example:
 }  
 
 
-| POST                        	| /question/community_new                                	|
+| POST                        	| /question/new_community                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
 | Result Type                 	| JSON                                   	|
@@ -139,15 +139,17 @@ Request body example:
 }  
 
 Success response example:
-{
-"question": "How old is Harry Potter at the beginning of the first book?",  
-"options": [  
-"11",  
-"15",  
-"He wasn't born"  
-],  
-"answer": "1"  
-}
+{  
+    "id": 49798,  
+    "text": "How old is Harry Potter at the beginning of the first book?",  
+    "category": "Community",  
+    "options": [  
+        "Wrong : 145fdsfds",  
+        "Wrong : 15",  
+        "Wrong : He wasn't born",  
+        "Right : 1"  
+    ]  
+}  
 
 
 | POST                        	| /question/answer/option                                             	|
