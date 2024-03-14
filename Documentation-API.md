@@ -118,7 +118,7 @@ Success response example:
 }  
 
 
-| POST                        	| /question/add                                	|
+| POST                        	| /question/community_new                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
 | Result Type                 	| JSON                                   	|
