@@ -90,10 +90,9 @@ Success response example:
 
 Success response example
 {  
-"question_id":1,
-"category_id":1,  
-"category_name":"animals",  
-"question":"What is the fastest animal in the world?"  
+"id":1,
+"category":1,  
+"text":"What is the fastest animal in the world?"  
 }  
 
 
