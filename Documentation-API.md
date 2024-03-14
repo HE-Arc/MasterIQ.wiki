@@ -144,7 +144,7 @@ Success response example:
     "text": "How old is Harry Potter at the beginning of the first book?",  
     "category": "Community",  
     "options": [  
-        "Wrong : 145fdsfds",  
+        "Wrong : 145",  
         "Wrong : 15",  
         "Wrong : He wasn't born",  
         "Right : 1"  
