@@ -79,7 +79,7 @@ Success response example:
 }  
 
 
-| GET                        	| /question/{category_id}/                                  	|
+| GET                        	| /question/{category_id}/new                                	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
 | Result Type                 	| JSON                                                           	|
@@ -118,7 +118,7 @@ Success response example:
 }  
 
 
-| POST                        	| /question                                	|
+| POST                        	| /question/add                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
 | Result Type                 	| JSON                                   	|
