@@ -90,9 +90,9 @@ Success response example:
 
 Success response example
 {  
-"id":1,
-"category":1,  
-"text":"What is the fastest animal in the world?"  
+    "id": 623,  
+    "text": "What is the Yorkshire Terriers average lifespan?\n",  
+    "category": "Animals"  
 }  
 
 
