@@ -140,15 +140,8 @@ Request body example:
 
 Success response example:
 {  
-    "id": 49798,  
-    "text": "How old is Harry Potter at the beginning of the first book?",  
-    "category": "Community",  
-    "options": [  
-        "Wrong : 145",  
-        "Wrong : 15",  
-        "Wrong : He wasn't born",  
-        "Right : 1"  
-    ]  
+    "text": "Howfdsfds old is Harry Potter at the beginning of the first book?",
+    "category": "Community"
 }  
 
 
