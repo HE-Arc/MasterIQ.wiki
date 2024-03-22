@@ -78,7 +78,7 @@ Success response example:
 "user_score": 1000  
 }  
 
-
+Implémenté
 | GET                        	| /question/{category_id}/new                                	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
@@ -117,7 +117,7 @@ Success response example:
 }  
 }  
 
-
+Implémenté
 | POST                        	| /question/new_community                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
