@@ -225,7 +225,7 @@ Success response example:
 
 
 
-| GET                         	| /user_position/{category_id}                                    	|
+| GET                         	| /rank/{category_id}/user                                        	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user rank and IQ in category                                	|
 | Result Type                 	| JSON                                                            	|
@@ -240,7 +240,7 @@ Success response example:
 "user_iq": 108  
 }  
 
-| GET                         	| /rank/{category_id}/user                                        	|
+| GET                         	| /user_position/{category_id}                                    	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user IQ in category                                         	|
 | Result Type                 	| JSON                                                            	|
