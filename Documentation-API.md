@@ -201,7 +201,7 @@ Success response example:
 }  
 
 
-| GET                         	| /rank/global/leaderboard             	|
+| GET                         	| /rank/global_leaderboard             	|
 |-----------------------------	|-------------------------------------	|
 | Description                 	| Get the 10 global best best players 	|
 | Result Type                 	| JSON                                	|
@@ -230,7 +230,7 @@ Success response example:
 ...  
 ]  
   
-| GET                         	| /rank/global/user                                   	|
+| GET                         	| /rank/global_user                                   	|
 |-----------------------------	|-----------------------------------------------------------	|
 | Description                 	| Get the position in leaderboard and score of current user 	|
 | Result Type                 	| JSON                                                      	|
