@@ -95,7 +95,7 @@ Success response example
     "category": "Animals"  
 }  
 
-
+Implémenté
 | GET                         	| /question/options                               	|
 |-----------------------------	|-------------------------------------------------	|
 | Description                 	| Get the options for the user's current question 	|
