@@ -1,5 +1,4 @@
 
-Implémenté
 | GET                         	| /category/iq                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get all categories with the IQ of current User 	|
@@ -21,7 +20,6 @@ Success response exemple: (keys are category id)
   }  
 }  
 
-Implémenté
 | GET                         	| /category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
@@ -39,7 +37,6 @@ Success response example:
 "user_score": 1000  
 }  
 
-Implémenté
 | GET                        	| /question/{category_id}/new                                	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
@@ -56,7 +53,6 @@ Success response example
     "category": "Animals"  
 }  
 
-Implémenté
 | GET                         	| /question/options                               	|
 |-----------------------------	|-------------------------------------------------	|
 | Description                 	| Get the options for the user's current question 	|
@@ -78,7 +74,6 @@ Success response example:
 }  
 }  
 
-Implémenté
 | POST                        	| /question/new_community                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
@@ -105,7 +100,6 @@ Success response example:
     "category": "Community"
 }  
 
-Implémenté
 | POST                        	| /question/answer/option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
@@ -133,7 +127,6 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-Implémenté
 | POST                        	| /question/answer/text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
@@ -255,6 +248,7 @@ Success response example:
 "user_iq": 108  
 }  
 
+NON IMPLEMENTE
 | POST                        	| /user/login                          	|
 |-----------------------------	|---------------------------------	|
 | Description                 	| Authentificate user             	|
@@ -264,6 +258,9 @@ Success response example:
 | Parameters                 	| -                               	|
 | Failure cases             	| Login credentials unvalid - 401 	|
 
+
+
+NON IMPLEMENTE
 | POST                        	| /user/register                    	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
@@ -273,6 +270,8 @@ Success response example:
 | Parameters                  	| -                            	|
 | Failure cases           	| Username already taken - 409 	|
 
+
+NON IMPLEMENTE
 | GET                           | /coffee               	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Brew a coffee     	        |
