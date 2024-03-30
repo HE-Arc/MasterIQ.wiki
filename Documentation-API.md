@@ -144,7 +144,7 @@ Success response example:
     "category": "Community"
 }  
 
-
+Implémenté
 | POST                        	| /question/answer/option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
@@ -172,6 +172,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
+Implémenté
 | POST                        	| /question/answer/text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
