@@ -33,45 +33,6 @@ Implémenté
 
 Success response exemple:  
 return image
-
-| GET                         	| /rank/global/leaderboard             	|
-|-----------------------------	|-------------------------------------	|
-| Description                 	| Get the 10 global best best players 	|
-| Result Type                 	| JSON                                	|
-| Authentification mandatory? 	| Yes                                 	|
-| Controller                  	|                                     	|
-| Parameters                  	| -                                   	|
-| Failure cases              	| User is not authentificated - 401   	|
-
-Success response infos:  
-JSON array are ordered. The first element of the list is the first player, and it then goes in descending order  
-The array must contains at maximum 10 entry. If there is less than 10 entry, it means that there is less than 10 players in the database.   
-Score calculation is still not decided, scores in example may not be representative of real data.  
-  
-Success response example:  
-[  
-    {  
-    "user_id":123,  
-    "user_name":"Strogator",  
-    "user_score":1890  
-    },  
-    {  
-    "user_id":3,  
-    "user_name":"Krucksy",  
-    "user_score":1800  
-    },  
-...  
-]  
-  
-| GET                         	| /rank/global/user                                   	|
-|-----------------------------	|-----------------------------------------------------------	|
-| Description                 	| Get the position in leaderboard and score of current user 	|
-| Result Type                 	| JSON                                                      	|
-| Authentification mandatory? 	| Yes                                                       	|
-| Controller                  	|                                                           	|
-| Parameters                  	| -                                                         	|
-| Failure cases                	| User is not authentificated - 401                         	|
-
 Success response example:  
 {  
 "user_rank": 45,  
@@ -224,8 +185,6 @@ Success response example:
 ...  
 ] 
 
-
-
 | GET                         	| /rank/{category_id}/user                                        	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user rank and IQ in category                                	|
@@ -241,7 +200,48 @@ Success response example:
 "user_iq": 108  
 }  
 
-| GET                         	| /user_position/{category_id}                                    	|
+
+| GET                         	| /rank/global/leaderboard             	|
+|-----------------------------	|-------------------------------------	|
+| Description                 	| Get the 10 global best best players 	|
+| Result Type                 	| JSON                                	|
+| Authentification mandatory? 	| Yes                                 	|
+| Controller                  	|                                     	|
+| Parameters                  	| -                                   	|
+| Failure cases              	| User is not authentificated - 401   	|
+
+Success response infos:  
+JSON array are ordered. The first element of the list is the first player, and it then goes in descending order  
+The array must contains at maximum 10 entry. If there is less than 10 entry, it means that there is less than 10 players in the database.   
+Score calculation is still not decided, scores in example may not be representative of real data.  
+  
+Success response example:  
+[  
+    {  
+    "user_id":123,  
+    "user_name":"Strogator",  
+    "user_score":1890  
+    },  
+    {  
+    "user_id":3,  
+    "user_name":"Krucksy",  
+    "user_score":1800  
+    },  
+...  
+]  
+  
+| GET                         	| /rank/global/user                                   	|
+|-----------------------------	|-----------------------------------------------------------	|
+| Description                 	| Get the position in leaderboard and score of current user 	|
+| Result Type                 	| JSON                                                      	|
+| Authentification mandatory? 	| Yes                                                       	|
+| Controller                  	|                                                           	|
+| Parameters                  	| -                                                         	|
+| Failure cases                	| User is not authentificated - 401                         	|
+
+
+
+| GET                         	| /category/{category_id}/user_iq                                 	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user IQ in category                                         	|
 | Result Type                 	| JSON                                                            	|
