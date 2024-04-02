@@ -163,9 +163,9 @@ or
 | Parameters                 	|                   	|
 | Failure cases                	| User is not authentificated - 401       |
 
-Success response example
+Success response example  
 {  
-    "options_asked":True   
+    "options_asked":true   
 } 
 
 | GET                         	| /api/rank/{category_id}/leaderboard                               	|
