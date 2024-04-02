@@ -1,5 +1,5 @@
 
-| GET                         	| /category/iq                       	|
+| GET                         	| /api/category/iq                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get all categories with the IQ of current User 	|
 | Result Type                 	| JSON                                           	|
@@ -20,7 +20,7 @@ Success response exemple: (keys are category id)
   }  
 }  
 
-| GET                         	| /category/{category_id}/image                       	|
+| GET                         	| /api/category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
 | Result Type                 	| Image|
@@ -37,7 +37,7 @@ Success response example:
 "user_score": 1000  
 }  
 
-| GET                        	| /question/{category_id}/new                                	|
+| GET                        	| /api/question/{category_id}/new                                	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Set the current question for the user, and return the question 	|
 | Result Type                 	| JSON                                                           	|
@@ -53,7 +53,7 @@ Success response example
     "category": "Animals"  
 }  
 
-| GET                         	| /question/options                               	|
+| GET                         	| /api/question/options                               	|
 |-----------------------------	|-------------------------------------------------	|
 | Description                 	| Get the options for the user's current question 	|
 | Result Type                 	| JSON                                            	|
@@ -74,7 +74,7 @@ Success response example:
 }  
 }  
 
-| POST                        	| /question/new_community                                	|
+| POST                        	| /api/question/new_community                                	|
 |-----------------------------	|------------------------------------------	|
 | Description                 	| add a question to the community category 	|
 | Result Type                 	| JSON                                   	|
@@ -100,7 +100,7 @@ Success response example:
     "category": "Community"
 }  
 
-| POST                        	| /question/answer_option                                             	|
+| POST                        	| /api/question/answer_option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
 | Result Type                 	| JSON                                                                 	|
@@ -127,7 +127,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| POST                        	| /question/answer_text                                                 	|
+| POST                        	| /api/question/answer_text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
 | Result Type                 	| JSON                                                                   	|
@@ -154,7 +154,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| GET                         	| /rank/{category_id}/leaderboard                               	|
+| GET                         	| /api/rank/{category_id}/leaderboard                               	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get best players in category                                    	|
 | Result Type                 	| JSON                                                            	|
@@ -178,7 +178,7 @@ Success response example:
 ...  
 ] 
 
-| GET                         	| /rank/{category_id}/user                                        	|
+| GET                         	| /api/rank/{category_id}/user                                        	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get user rank and IQ in category                                	|
 | Result Type                 	| JSON                                                            	|
@@ -194,7 +194,7 @@ Success response example:
 }  
 
 
-| GET                         	| /rank/global_leaderboard             	|
+| GET                         	| /api/rank/global_leaderboard             	|
 |-----------------------------	|-------------------------------------	|
 | Description                 	| Get the 10 global best best players 	|
 | Result Type                 	| JSON                                	|
@@ -223,7 +223,7 @@ Success response example:
 ...  
 ]  
   
-| GET                         	| /rank/global_user                                   	|
+| GET                         	| /api/rank/global_user                                   	|
 |-----------------------------	|-----------------------------------------------------------	|
 | Description                 	| Get the position in leaderboard and score of current user 	|
 | Result Type                 	| JSON                                                      	|
@@ -249,7 +249,7 @@ Success response example:
 }  
 
 NON IMPLEMENTE
-| POST                        	| /user/login                          	|
+| POST                        	| /api/user/login                          	|
 |-----------------------------	|---------------------------------	|
 | Description                 	| Authentificate user             	|
 | Result Type                 	| -                          	|
@@ -261,7 +261,7 @@ NON IMPLEMENTE
 
 
 NON IMPLEMENTE
-| POST                        	| /user/register                    	|
+| POST                        	| /api/user/register                    	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
 | Result Type                 	| -                        	|
@@ -272,7 +272,7 @@ NON IMPLEMENTE
 
 
 NON IMPLEMENTE
-| GET                           | /coffee               	|
+| GET                           | /api/coffee               	|
 |-----------------------------	|------------------------------	|
 | Description                 	| Brew a coffee     	        |
 | Result Type                 	| -                        	|
