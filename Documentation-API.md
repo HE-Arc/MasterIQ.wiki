@@ -154,6 +154,20 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
+| GET                        	| /api/question/options_asked                              	|
+|-----------------------------	|----------------------------------------------------------------	|
+| Description                 	| Indicate if the user already asked for the options 	|
+| Result Type                 	| JSON                                                           	|
+| Authentification mandatory? 	| Yes                                                            	|
+| Controller                  	|                                                                	|
+| Parameters                 	|                   	|
+| Failure cases                	| User is not authentificated - 401       |
+
+Success response example
+{  
+    "options_asked":True   
+} 
+
 | GET                         	| /api/rank/{category_id}/leaderboard                               	|
 |-----------------------------	|-----------------------------------------------------------------	|
 | Description                 	| Get best players in category                                    	|
