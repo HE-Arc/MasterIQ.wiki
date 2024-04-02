@@ -100,7 +100,7 @@ Success response example:
     "category": "Community"
 }  
 
-| POST                        	| /question/answer/option                                             	|
+| POST                        	| /question/answer_option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
 | Result Type                 	| JSON                                                                 	|
@@ -127,7 +127,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| POST                        	| /question/answer/text                                                 	|
+| POST                        	| /question/answer_text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
 | Result Type                 	| JSON                                                                   	|
