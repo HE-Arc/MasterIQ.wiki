@@ -1,2 +1,2 @@
-La base de données étant générée automatiquement par Django, ce schéma n'est qu'une représentation abstraite. Les noms des tables et colonnes peuvent changer.
+La base de données étant générée automatiquement par Django, ce schéma n'est qu'une représentation abstraite. Les noms des tables et colonnes peuvent changer, ainsi que leur type et leur contenu
 ![image](https://github.com/HE-Arc/MasterIQ/assets/101628776/70219016-213f-4ef5-a817-d6b6830fed42)
