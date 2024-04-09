@@ -6,6 +6,7 @@
 | Authentification mandatory? 	| Yes                                            	|
 | Controller                  	|                                                	|
 | Parameters               	| -                                              	|
+| Success code                  | 200 OK                                                |
 | Failure cases               	| User is not authentificated - 401              	|
 
 Success response exemple: (keys are category id)   
@@ -27,14 +28,25 @@ Success response exemple: (keys are category id)
 | Authentification mandatory? 	| No                                          	|
 | Controller                  	|                                                	|
 | Parameters               	| -                                              	|
+| Success code                  | 200 OK                                                |
 | Failure cases               	| Category doesn't exist  - 404           	|
 
-Success response exemple:  
+Success response:  
 return image
+
+| GET                         	| /category/{category_id}/user_iq                                 	|
+|-----------------------------	|-----------------------------------------------------------------	|
+| Description                 	| Get user IQ in category                                         	|
+| Result Type                 	| JSON                                                            	|
+| Authentification mandatory? 	| Yes                                                             	|
+| Controller                  	|                                                                 	|
+| Parameters                 	| -                                                               	|
+| Success code                  | 200 OK                                                |
+| Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
+
 Success response example:  
 {  
-"user_rank": 45,  
-"user_score": 1000  
+"user_iq": 108  
 }  
 
 | GET                        	| /api/question/{category_id}/new                                	|
@@ -44,7 +56,8 @@ Success response example:
 | Authentification mandatory? 	| Yes                                                            	|
 | Controller                  	|                                                                	|
 | Parameters                 	| category_id: ID of the question's category                     	|
-| Failure cases                	| User is not authentificated - 401 Category does not exist - 404       |
+| Success code                  | 200 OK                                                |
+| Failure cases                	| User is not authentificated - 401 / Category does not exist - 404       |
 
 Success response example
 {  
@@ -53,6 +66,9 @@ Success response example
     "category": "Animals"  
 }  
 
+
+
+
 | GET                         	| /api/question/options                               	|
 |-----------------------------	|-------------------------------------------------	|
 | Description                 	| Get the options for the user's current question 	|
@@ -60,7 +76,8 @@ Success response example
 | Authentification mandatory? 	| Yes                                             	|
 | Controller                  	|                                                 	|
 | Parameters                 	| -                                               	|
-| Failure cases                	| User is not authentificated - 401               	|
+| Success code                  | 200 OK                                                |
+| Failure cases                	| User is not authentificated - 401  / No questions being answered at the moment - 449          	|
 
 Success response example:  
 {  
@@ -81,7 +98,8 @@ Success response example:
 | Authentification mandatory? 	| Yes                                      	|
 | Controller                  	|                                          	|
 | Parameters                 	| -                                        	|
-| Failure cases             	| User is not authentificated - 401        	|
+| Success code                  | 201 CREATED                                                |
+| Failure cases             	| User is not authentificated - 401 / Body data invalid - 400       	|
 
 Request body example:  
 {  
@@ -107,7 +125,8 @@ Success response example:
 | Authentification mandatory? 	| Yes                                                                  	|
 | Controller                  	|                                                                      	|
 | Parameters                	| -                                                                    	|
-| Failure cases              	| User is not authentificated - 401 User did not ask for options - 403 	|
+| Success code                  | 200 OK                                                |
+| Failure cases              	| User is not authentificated -  / User did not ask for options - 400 / No questions being answered at the moment - 449	|
 
 request body example:  
 {  
@@ -134,7 +153,8 @@ or
 | Authentification mandatory? 	| Yes                                                                    	|
 | Controller                  	|                                                                        	|
 | Parameters               	| -                                                                      	|
-| Failure cases               	| User is not authentificated - 401 User already asked for options - 403 	|
+| Success code                  | 200 OK                                                |
+| Failure cases               	| User is not authentificated - 401 User already asked for options - 400 / No questions being answered at the moment - 449 	|
 
 Request body example:
 {
@@ -161,7 +181,7 @@ or
 | Authentification mandatory? 	| Yes                                                            	|
 | Controller                  	|                                                                	|
 | Parameters                 	|                   	|
-| Failure cases                	| User is not authentificated - 401       |
+| Failure cases                	| User is not authentificated - 401 / No questions being answered at the moment - 449      |
 
 Success response example  
 {  
@@ -175,6 +195,7 @@ Success response example
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
 | Parameters                 	| -                                                               	|
+| Success code                  | 200 OK                                                |
 | Failure cases              	| User is not authentificated - 401 Category does not exist - 404 	|
 
 Success response example:  
@@ -199,6 +220,7 @@ Success response example:
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
 | Parameters               	| -                                                               	|
+| Success code                  | 200 OK                                                |
 | Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
 
 Success response example:  
@@ -215,6 +237,7 @@ Success response example:
 | Authentification mandatory? 	| Yes                                 	|
 | Controller                  	|                                     	|
 | Parameters                  	| -                                   	|
+| Success code                  | 200 OK                                                |
 | Failure cases              	| User is not authentificated - 401   	|
 
 Success response infos:  
@@ -244,51 +267,79 @@ Success response example:
 | Authentification mandatory? 	| Yes                                                       	|
 | Controller                  	|                                                           	|
 | Parameters                  	| -                                                         	|
+| Success code                  | 200 OK                                                |
 | Failure cases                	| User is not authentificated - 401                         	|
-
-
-
-| GET                         	| /category/{category_id}/user_iq                                 	|
-|-----------------------------	|-----------------------------------------------------------------	|
-| Description                 	| Get user IQ in category                                         	|
-| Result Type                 	| JSON                                                            	|
-| Authentification mandatory? 	| Yes                                                             	|
-| Controller                  	|                                                                 	|
-| Parameters                 	| -                                                               	|
-| Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
-
 Success response example:  
 {  
-"user_iq": 108  
+"user_rank": 45,  
+"user_score": 1000  
 }  
 
-NON IMPLEMENTE
+
 | POST                        	| /api/user/login                          	|
 |-----------------------------	|---------------------------------	|
 | Description                 	| Authentificate user             	|
-| Result Type                 	| -                          	|
+| Result Type                 	| JSON                                  |
 | Authentification mandatory? 	| No                              	|
 | Controller                  	|                                 	|
 | Parameters                 	| -                               	|
+| Success code                  | 200 OK                                                |
 | Failure cases             	| Login credentials unvalid - 401 	|
 
+request body example:  
+{  
+"username":"<username>",  
+"password":"<password>"  
+}  
+
+success answer example: Code 200
+{"message":"Login successful"}
+
+failure answer example:  Code 401
+{"message":"Invalid credentials"}
 
 
-NON IMPLEMENTE
-| POST                        	| /api/user/register                    	|
+| POST                        	| /api/user/signup              |
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
-| Result Type                 	| -                        	|
+| Result Type                 	| JSON                      	|
 | Authentification mandatory? 	| No                           	|
 | Controller                  	|                              	|
 | Parameters                  	| -                            	|
-| Failure cases           	| Username already taken - 409 	|
+| Success code                  | 201 CREATED                                                |
+| Failure cases           	| Username already taken - 400 	|
+
+request body example:  
+{  
+"username":"<username>",  
+"password":"<password>"  
+}  
+
+success answer example: Code 201
+{"message":"Signup successful"}
+
+failure answer example:  Code 400
+{"message":"Username already exists"}
+
+
+
+| POST                        	| /api/user/logout|
+|-----------------------------	|------------------------------	|
+| Description                 	| log out from account      	|
+| Result Type                 	| JSON                      	|
+| Authentification mandatory? 	| No                           	|
+| Controller                  	|                              	|
+| Parameters                  	| -                            	|
+| Success code                  | 200 OK                                                |
+
+success answer example: Code 200
+{"message":"Signup successful"}
 
 
 NON IMPLEMENTE
-| GET                           | /api/coffee               	|
+| GET                           | /api/user/coffee               	|
 |-----------------------------	|------------------------------	|
-| Description                 	| Brew a coffee     	        |
+| Description                 	| Brew a coffee for the user     	        |
 | Result Type                 	| -                        	|
 | Authentification mandatory? 	| No                           	|
 | Controller                  	|                              	|
