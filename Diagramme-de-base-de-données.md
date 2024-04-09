@@ -1,1 +1,2 @@
-![image](https://github.com/HE-Arc/MasterIQ/assets/101628776/163c7542-13fa-4637-a02c-fb89a4877b97)
+La base de données étant générée automatiquement par Django, ce schéma n'est qu'une représentation abstraite. Les noms des tables et colonnes peuvent changer.
+![image](https://github.com/HE-Arc/MasterIQ/assets/101628776/70219016-213f-4ef5-a817-d6b6830fed42)
