@@ -21,13 +21,30 @@ Success response exemple: (keys are category id)
   }  
 }  
 
+| GET                         	| /api/category/{category_id}/name                    	|
+|-----------------------------	|------------------------------------------------	|
+| Description                 	| Get the name of the given category |
+| Result Type                 	| JSON                                           	|
+| Authentification mandatory? 	| Yes                                            	|
+| Controller                  	|                                                	|
+| Parameters               	| category_id: ID of the category                                               	|
+| Success code                  | 200 OK                                                |
+| Failure cases               	| User is not authentificated - 401              	|
+
+Success response example:  
+{  
+"category_name": "Politics"  
+}  
+
+
+
 | GET                         	| /api/category/{category_id}/image                       	|
 |-----------------------------	|------------------------------------------------	|
 | Description                 	| Get category image 	|
 | Result Type                 	| Image|
 | Authentification mandatory? 	| No                                          	|
 | Controller                  	|                                                	|
-| Parameters               	| -                                              	|
+| Parameters               	| category_id: ID of the category                                             	|
 | Success code                  | 200 OK                                                |
 | Failure cases               	| Category doesn't exist  - 404           	|
 
@@ -40,7 +57,7 @@ return image
 | Result Type                 	| JSON                                                            	|
 | Authentification mandatory? 	| Yes                                                             	|
 | Controller                  	|                                                                 	|
-| Parameters                 	| -                                                               	|
+| Parameters                 	| category_id: ID of the category                                                             	|
 | Success code                  | 200 OK                                                |
 | Failure cases          	| User is not authentificated - 401 Category does not exist - 404 	|
 
