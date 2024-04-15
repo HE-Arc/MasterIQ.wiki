@@ -316,7 +316,7 @@ failure answer example:  Code 401
 {"message":"Invalid credentials"}
 
 
-| POST                        	| /api/user/signup              |
+| POST                        	| /api/user/register            |
 |-----------------------------	|------------------------------	|
 | Description                 	| Create new user account      	|
 | Result Type                 	| JSON                      	|
