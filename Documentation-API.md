@@ -293,15 +293,15 @@ Success response example:
 }  
 
 
-| POST                        	| /api/user/login                          	|
+| POST                        	| /api-token-auth/                    	|
 |-----------------------------	|---------------------------------	|
-| Description                 	| Authentificate user             	|
+| Description                 	| get user api token             	|
 | Result Type                 	| JSON                                  |
 | Authentification mandatory? 	| No                              	|
 | Controller                  	|                                 	|
 | Parameters                 	| -                               	|
 | Success code                  | 200 OK                                                |
-| Failure cases             	| Login credentials unvalid - 401 	|
+| Failure cases             	| Login credentials unvalid - 400 	|
 
 request body example:  
 {  
@@ -310,10 +310,13 @@ request body example:
 }  
 
 success answer example: Code 200
-{"message":"Login successful"}
+{"token": "2252495dbe26f259ceb716f4a25caaf54fcafc36"}
 
-failure answer example:  Code 401
-{"message":"Invalid credentials"}
+failure answer example:  Code 400
+{    "non_field_errors": [
+        "Unable to log in with provided credentials."
+    ]
+}
 
 
 | POST                        	| /api/user/register            |
@@ -337,20 +340,6 @@ success answer example: Code 201
 
 failure answer example:  Code 400
 {"message":"Username already exists"}
-
-
-
-| POST                        	| /api/user/logout|
-|-----------------------------	|------------------------------	|
-| Description                 	| log out from account      	|
-| Result Type                 	| JSON                      	|
-| Authentification mandatory? 	| No                           	|
-| Controller                  	|                              	|
-| Parameters                  	| -                            	|
-| Success code                  | 200 OK                                                |
-
-success answer example: Code 200
-{"message":"Signup successful"}
 
 
 NON IMPLEMENTE
