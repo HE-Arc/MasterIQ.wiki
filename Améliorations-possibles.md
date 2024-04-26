@@ -6,7 +6,7 @@ L'une des premières améliorations à envisager pour notre projet consiste à r
 ## Difficultés des questions
 Il serait intéressant d'avoir des niveaux de difficulté dans les questions pour créer un sentiment de progression à l'utilisateur. 
 
-## Question nécessitant les options pour répondre
+## Enlever les questions inadaptées
 ![image](https://github.com/HE-Arc/MasterIQ/assets/101628776/cf0d24f4-5afa-4865-bfb8-0e128a6869e4)
 Certaines questions, comme dans l'exemple ci-dessus, demande d'avoir les possibilités de réponse pour y répondre. Ce genre de question n'est pas compatible avec notre vision du jeu.
 
