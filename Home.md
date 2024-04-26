@@ -10,3 +10,4 @@ MasterIQ est une application web inspiré du jeu de société swissIQ. Le but es
 - [Diagramme de classes](Diagramme-de-classes)
 - [Améliorations possibles](Améliorations-possibles)
 - [Présentation](présentation)
+- [Variable d'environnement](Variable d'environnement)
