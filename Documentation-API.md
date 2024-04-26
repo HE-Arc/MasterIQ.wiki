@@ -86,7 +86,7 @@ Success response example
 
 
 
-| GET                         	| /api/question/options                               	|
+| GET                         	| /api/question/{category_id}/options                               	|
 |-----------------------------	|-------------------------------------------------	|
 | Description                 	| Get the options for the user's current question 	|
 | Result Type                 	| JSON                                            	|
@@ -94,7 +94,7 @@ Success response example
 | Controller                  	|                                                 	|
 | Parameters                 	| -                                               	|
 | Success code                  | 200 OK                                                |
-| Failure cases                	| User is not authentificated - 401  / No questions being answered at the moment - 449          	|
+| Failure cases                	| User is not authentificated - 401  / No questions being answered at the moment - 400          	|
 
 Success response example:  
 {  
@@ -135,7 +135,7 @@ Success response example:
     "category": "Community"
 }  
 
-| POST                        	| /api/question/answer_option                                             	|
+| POST                        	| /api/question/{category_id}/answer_option                                             	|
 |-----------------------------	|----------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as one of the proposed options      	|
 | Result Type                 	| JSON                                                                 	|
@@ -143,7 +143,7 @@ Success response example:
 | Controller                  	|                                                                      	|
 | Parameters                	| -                                                                    	|
 | Success code                  | 200 OK                                                |
-| Failure cases              	| User is not authentificated -  / User did not ask for options - 400 / No questions being answered at the moment - 449	|
+| Failure cases              	| User is not authentificated -  / User did not ask for options - 400 / No questions being answered at the moment - 400	|
 
 request body example:  
 {  
@@ -163,7 +163,7 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| POST                        	| /api/question/answer_text                                                 	|
+| POST                        	| /api/question/{category_id}/answer_text                                                 	|
 |-----------------------------	|------------------------------------------------------------------------	|
 | Description                 	| Send answer to current question, as text                               	|
 | Result Type                 	| JSON                                                                   	|
@@ -171,7 +171,7 @@ or
 | Controller                  	|                                                                        	|
 | Parameters               	| -                                                                      	|
 | Success code                  | 200 OK                                                |
-| Failure cases               	| User is not authentificated - 401 User already asked for options - 400 / No questions being answered at the moment - 449 	|
+| Failure cases               	| User is not authentificated - 401 User already asked for options - 400 / No questions being answered at the moment - 400 	|
 
 Request body example:
 {
@@ -191,14 +191,14 @@ or
 "answer_sent":"he wasn't born"  
 }  
 
-| GET                        	| /api/question/options_asked                              	|
+| GET                        	| /api/question/{category_id}/options_asked                              	|
 |-----------------------------	|----------------------------------------------------------------	|
 | Description                 	| Indicate if the user already asked for the options 	|
 | Result Type                 	| JSON                                                           	|
 | Authentification mandatory? 	| Yes                                                            	|
 | Controller                  	|                                                                	|
 | Parameters                 	|                   	|
-| Failure cases                	| User is not authentificated - 401 / No questions being answered at the moment - 449      |
+| Failure cases                	| User is not authentificated - 401 / No questions being answered at the moment - 400      |
 
 Success response example  
 {  
