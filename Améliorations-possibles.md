@@ -21,5 +21,7 @@ Avoir une visualtion de son IQ en permanence et de manière clair lorsque l'on r
 
 Le leaderboard ne se recharge pas entre chaque question ce qui peut provoquer un sentiment d'incompréhension pour l'utilisateur. 
 
+Un petit explicatif des badges obtenu aurait pu aider à améliorer l'expérience utilisateur 
+
 
 
