@@ -17,6 +17,8 @@ De plus, les réponses devrait être mélanger
 # User expérience 
 L'application propose actuellement un code couleur pour indiquer si la réponse est correcte ou erroné pour autant réafficher les options en indiquant clairement la réponse adéquate par rapport aux autres.
 
+Avoir une visualtion de son IQ en permanence et de manière clair lorsque l'on réponds au question. 
+
 Le leaderboard ne se recharge pas entre chaque question ce qui peut provoquer un sentiment d'incompréhension pour l'utilisateur. 
 
 
