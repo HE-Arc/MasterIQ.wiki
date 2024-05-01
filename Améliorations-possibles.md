@@ -1,7 +1,7 @@
 Ceci est un brouillon, tout les éléments restent à être rédigées correctement
 
 # Question
-L'une des premières améliorations à envisager pour notre projet consiste à remplacer notre dataset actuel. Bien que celui-ci soit riche en contenu avec de nombreuses questions et catégories, nous constatons que les questions sont souvent difficiles car elles sont centrées sur les États-Unis des années 90. Pour autant dans un contexte académique le dataset actuelle rempli parfaitement ces fonctions. 
+L'une des premières améliorations à envisager pour notre projet consiste à remplacer notre dataset actuel. Bien que celui-ci soit riche en contenu avec de nombreuses questions et catégories, nous constatons que les questions sont souvent difficiles car elles sont centrées sur les États-Unis des années 1990-2000. Pour autant dans un contexte académique le dataset actuelle rempli parfaitement ces fonctions. 
 
 ## Difficultés des questions
 Il serait intéressant d'avoir des niveaux de difficulté dans les questions pour créer un sentiment de progression à l'utilisateur. 
@@ -15,7 +15,7 @@ Comme la catégorie n'est pas modéré il aurait été préférable d'avoir un a
 De plus, les réponses devrait être mélanger 
 
 # User expérience 
-L'application propose actuellement un code couleur pour indiquer si la réponse est correcte ou erroné pour autant réafficher les options en indiquant clairement la réponse adéquate par rapport aux autres.
+L'application propose actuellement un code couleur pour indiquer si la réponse est correcte ou erroné pour autant réafficher les options en indiquant clairement la réponse adéquate par rapport aux autres serait un plus.
 
 Avoir une visualtion de son IQ en permanence et de manière clair lorsque l'on réponds au question. 
 
