@@ -13,7 +13,7 @@ Pour correspondre à notre vision, la catégorie est délibérément non modér�
 
 Enfin, il est nécessaire d'implémenter un système permettant de mélanger l'ordre des réponses.
 
-# User expérience 
+# Expérience utilisateur 
 L'application actuelle utilise un code couleur pour indiquer la précision des réponses, mais il serait bénéfique de réafficher les options de manière à clairement mettre en évidence la réponse correcte par rapport aux autres. Cette approche renforcerait la compréhension et l'apprentissage des utilisateurs.
 
 Il serait également avantageux d'avoir une visualisation claire et constante du score IQ pendant la résolution des questions, offrant ainsi un retour d'information immédiat sur la performance.
@@ -22,6 +22,8 @@ Le leaderboard devrait être actualisé entre chaque question pour éviter toute
 
 Fournir des explications succinctes sur les badges obtenus pourrait grandement améliorer l'expérience utilisateur en informant les utilisateurs sur leurs réalisations.
 
+## Validation des réponses
+Même si une première validation des réponses directes est déjà effectuée, son amélioration par le biais d'un algorithme serait hautement bénéfique. Eb effet cette approche permettrait d'accroître la précision et la fiabilité de la validation des réponses fournies par les utilisateurs, améliorant ainsi l'expérience globale de l'application.
 
 
 
